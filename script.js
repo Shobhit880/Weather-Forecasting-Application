@@ -2,7 +2,7 @@ const form = document.getElementById('searchForm');
 const cityInput = document.getElementById('cityInput');
 const weatherInfo = document.getElementById('weatherInfo');
 
-const API_KEY = 'f5394c491e4cd9dc0081530bb276ef7b';
+const API_KEY = 'MY_API_KEY';
 
 function showMessage(message, isError = false) {
     weatherInfo.innerHTML = `<p class="${isError ? 'placeholder' : ''}">${message}</p>`;
